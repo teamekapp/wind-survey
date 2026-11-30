@@ -22,38 +22,28 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+
 const translations = {
   pl: {
     nav: ["Strona główna", "O nas", "Usługi", "Technologia", "Kontakt"],
     quote: "Zamów wycenę",
     eyebrow: "INSPEKCJE MORSKICH FARM WIATROWYCH",
 
-heroTitle: "PRECYZJA DLA ENERGII PRZYSZŁOŚCI.",
+    heroTitle: "PRECYZJA DLA ENERGII PRZYSZŁOŚCI.",
+    heroText:
+      "Specjalistyczne inspekcje morskich turbin wiatrowych z wykorzystaniem nowoczesnych technologii dronowych.",
 
-heroText:
-  "Specjalistyczne inspekcje morskich turbin wiatrowych z wykorzystaniem nowoczesnych technologii dronowych.",
+    aboutLabel: "O NAS",
+    aboutTitle: "Offshore wind. Nowoczesne podejście do inspekcji.",
+    aboutText:
+      "Specjalizujemy się w inspekcjach morskich turbin wiatrowych. Łączymy zaawansowane technologie dronowe z precyzyjną dokumentacją i analizą techniczną.",
+    aboutPoints: [
+      "Inspekcje morskich turbin wiatrowych",
+      "Precyzyjna dokumentacja wizualna",
+      "Nowoczesne technologie dronowe",
+    ],
+    secondaryButton: "Poznaj nasze podejście",
 
-aboutTitle:
-  "Offshore wind. Nowoczesne podejście do inspekcji.",
-
-aboutText:
-  "Specjalizujemy się w inspekcjach morskich turbin wiatrowych. Łączymy zaawansowane technologie dronowe z precyzyjną dokumentacją i analizą techniczną.",
-  aboutPoints: [
-    "Inspekcje morskich turbin wiatrowych",
-    "Precyzyjna dokumentacja wizualna",
-    "Nowoczesne technologie dronowe",
-  ],
-servicesTitle:
-  "Inspekcje morskich turbin wiatrowych",
-
-technologyTitle:
-  "Technologia dla wymagającego środowiska offshore.",
-
-technologyText:
-  "Wykorzystujemy nowoczesne platformy dronowe i specjalistyczny sprzęt do dokumentowania stanu technicznego turbin pracujących w środowisku morskim.",
-
-footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
- 
     servicesLabel: "NASZA OFERTA",
     servicesTitle: "Kompleksowe inspekcje turbin wiatrowych",
     servicesText:
@@ -76,6 +66,7 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
         text: "Przejrzyste raporty, dokumentacja zdjęciowa i zestawienie wyników inspekcji.",
       },
     ],
+
     technologyLabel: "TECHNOLOGIA",
     technologyTitle: "Nowoczesne narzędzia. Wiarygodne wyniki.",
     technologyText:
@@ -85,6 +76,7 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
       "Precyzyjne dane inspekcyjne",
       "Dokumentacja i analiza wyników",
     ],
+
     whyLabel: "DLACZEGO WIND SURVEY",
     whyTitle: "Inspekcja bez kompromisów.",
     advantages: [
@@ -92,6 +84,7 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
       ["Bezpieczeństwo", "Ograniczenie konieczności bezpośredniego dostępu do kontrolowanych elementów."],
       ["Efektywność", "Nowoczesne metody inspekcji i sprawna realizacja."],
     ],
+
     contactLabel: "POROZMAWIAJMY",
     contactTitle: "Zaplanuj swoją inspekcję.",
     contactText:
@@ -102,41 +95,32 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
     message: "Opisz zakres inspekcji",
     send: "Wyślij zapytanie",
     formNote: "Odpowiemy na Twoje zapytanie najszybciej, jak to możliwe.",
+
     footerText: "INSPEKCJE WIATRAKÓW DRONAMI",
     footerRights: "Wszelkie prawa zastrzeżone.",
     location: "Polska",
   },
+
   en: {
     nav: ["Home", "About", "Services", "Technology", "Contact"],
     quote: "Request a quote",
     eyebrow: "OFFSHORE WIND FARM INSPECTIONS",
 
-heroTitle: "PRECISION FOR THE ENERGY OF TOMORROW.",
+    heroTitle: "PRECISION FOR THE ENERGY OF TOMORROW.",
+    heroText:
+      "Specialised offshore wind turbine inspections using advanced drone technology.",
 
-heroText:
-  "Specialised offshore wind turbine inspections using advanced drone technology.",
+    aboutLabel: "ABOUT US",
+    aboutTitle: "Offshore wind. A modern approach to inspection.",
+    aboutText:
+      "We specialise in offshore wind turbine inspections, combining advanced drone technology with precise documentation and technical analysis.",
+    aboutPoints: [
+      "Offshore wind turbine inspections",
+      "Precise visual documentation",
+      "Advanced drone technology",
+    ],
+    secondaryButton: "Discover our approach",
 
-aboutTitle:
-  "Offshore wind. A modern approach to inspection.",
-
-aboutText:
-  "We specialise in offshore wind turbine inspections, combining advanced drone technology with precise documentation and technical analysis.",
-  aboutPoints: [
-    "Offshore wind turbine inspections",
-    "Precise visual documentation",
-    "Advanced drone technology",
-  ],
-servicesTitle:
-  "Offshore wind turbine inspections",
-
-technologyTitle:
-  "Technology for demanding offshore environments.",
-
-technologyText:
-  "We use advanced drone platforms and specialist equipment to document the technical condition of wind turbines operating in marine environments.",
-
-footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
-   
     servicesLabel: "OUR SERVICES",
     servicesTitle: "Comprehensive wind turbine inspections",
     servicesText:
@@ -159,6 +143,7 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
         text: "Clear reports, photographic documentation and inspection findings.",
       },
     ],
+
     technologyLabel: "TECHNOLOGY",
     technologyTitle: "Advanced tools. Reliable results.",
     technologyText:
@@ -168,6 +153,7 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
       "Precise inspection data",
       "Documentation and analysis",
     ],
+
     whyLabel: "WHY WIND SURVEY",
     whyTitle: "Inspection without compromise.",
     advantages: [
@@ -175,6 +161,7 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
       ["Safety", "Reduced need for direct access to inspected components."],
       ["Efficiency", "Modern inspection methods and efficient delivery."],
     ],
+
     contactLabel: "LET'S TALK",
     contactTitle: "Plan your inspection.",
     contactText:
@@ -185,11 +172,13 @@ footerText: "OFFSHORE WIND TURBINE INSPECTIONS",
     message: "Describe your inspection requirements",
     send: "Send an enquiry",
     formNote: "We will respond to your enquiry as soon as possible.",
+
     footerText: "DRONE WIND TURBINE INSPECTIONS",
     footerRights: "All rights reserved.",
     location: "Poland",
   },
 };
+
 
 const serviceIcons = [
   ScanSearch,
